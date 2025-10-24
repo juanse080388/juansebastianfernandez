@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Sebastián Fernández</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <ul class="nav-links">
+        <li>
+          <a href="./paginas/galeriadefotos.html" data-es="Galería" data-en="Gallery" data-ja="ギャラリー">Galería</a>
+        </li>
+        <li>
+          <a href="./paginas/acercademi.html" data-es="Acerca de mí" data-en="About me" data-ja="私について">Acerca de mí</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="language-switch">
+      <button data-lang="es"><img src="./img/banderitas/es.png" alt="Español" title="Español" /></button>
+      <button data-lang="en"><img src="./img/banderitas/us.png" alt="English" title="English" /></button>
+      <button data-lang="ja"><img src="./img/banderitas/jp.png" alt="日本語" title="日本語" /></button>
+    </div>
+
+    <!-- NOMBRE DEL ARTISTA -->
+    <h1 class="nombre-artista" data-es="Juan Sebastián Fernández" data-en="Juan Sebastián Fernández" data-ja="フアン・セバスティアン・フェルナンデス">
+      Juan Sebastián Fernández
+    </h1>
+
+    <!-- TÍTULO DEL ARTISTA -->
+    <h2 class="titulo-artista" data-es="Artista internacional de malambo argentino" data-en="International Argentine Malambo Artist" data-ja="アルゼンチン・マランボの国際的アーティスト">
+      Artista internacional de malambo argentino
+    </h2>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- SECCIÓN DE BIENVENIDA -->
+    <section id="inicio" class="section">
+      <p data-es="Bienvenido a la web oficial de Juan Sebastián Fernández, artista internacional de malambo, profesor y creador argentino. Explora su arte, trayectoria y galería de fotos." 
+         data-en="Welcome to the official website of Juan Sebastián Fernández, international malambo artist, Argentine teacher and creator. Explore his art, career, and photo gallery."
+         data-ja="アルゼンチンのマランボ国際的アーティスト、教師、クリエイターであるフアン・セバスティアン・フェルナンデスの公式ウェブサイトへようこそ。彼の芸術、経歴、写真ギャラリーをご覧ください。">
+        Bienvenido a la web oficial de Juan Sebastián Fernández, artista internacional de malambo, profesor y creador argentino. Explora su arte, trayectoria y galería de fotos.
+      </p>
+      <img src="./img/sebafrontal.JPG" alt="sebafrontal" class="inicio-img" />
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p data-es="© 2025 Juan Sebastián Fernández - Todos los derechos reservados."
+       data-en="© 2025 Juan Sebastián Fernández - All rights reserved."
+       data-ja="© 2025 フアン・セバスティアン・フェルナンデス - すべての権利を保有。">
+      © 2025 Juan Sebastián Fernández - Todos los derechos reservados.
+    </p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" />
+  </div>
+
+  <!-- JS -->
+  <script src="./js/ligthbox.js"></script>
+  <script src="./js/lang.js"></script>
+</body>
+</html>
